@@ -1,0 +1,6 @@
+{
+  "name": "Senior Assistant",
+  "description": "Accessible launcher, voice-guided smartphone assistant, SOS emergency alerts, and overlay support for seniors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
